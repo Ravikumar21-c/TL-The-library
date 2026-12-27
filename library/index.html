@@ -28,7 +28,7 @@
         <!-- LEFT : BOOKING SYSTEM -->
         <div class="booking">
 
-            <h2>🎟 Seat Booking</h2>
+            <h2><span class="pixel-icon" aria-hidden="true">▣</span> Seat Booking</h2>
 
             <input type="text" id="name" placeholder="Student Name">
 
@@ -46,7 +46,7 @@
             <p class="legend">Pick a time slot first. Green is yours, red with ✖ is not available.</p>
             <div class="seats" id="seats"></div>
 
-            <button onclick="bookSeat()">📲 Book via WhatsApp</button>
+            <button onclick="bookSeat()"><span class="pixel-icon" aria-hidden="true">◉</span> Book via WhatsApp</button>
 
             <p id="details" aria-live="polite">No seat picked yet.</p>
 
@@ -56,17 +56,17 @@
         <div class="info">
 
             <div class="card">
-                <h3>🏛 Library Facilities</h3>
+                <h3><span class="pixel-icon" aria-hidden="true">▤</span> Library Facilities</h3>
                 <ul>
-                    <li>📶 High-Speed Wi-Fi</li>
-                    <li>💧 Cold Drinking Water</li>
-                    <li>🤝 Friendly Staff</li>
-                    <li>🔇 Quiet Study Zones</li>
+                    <li><span class="pixel-icon" aria-hidden="true">⌁</span> High-Speed Wi-Fi</li>
+                    <li><span class="pixel-icon" aria-hidden="true">◆</span> Cold Drinking Water</li>
+                    <li><span class="pixel-icon" aria-hidden="true">✦</span> Friendly Staff</li>
+                    <li><span class="pixel-icon" aria-hidden="true">◖</span> Quiet Study Zones</li>
                 </ul>
             </div>
 
             <div class="card">
-                <h3>📜 Rules / Notes</h3>
+                <h3><span class="pixel-icon" aria-hidden="true">▧</span> Rules / Notes</h3>
                 <ul>
                     <li>Please maintain silence</li>
                     <li>No phone calls in study area</li>
@@ -76,7 +76,7 @@
 
 
             <div class="card">
-                <h3>📚 Search & Rent / Buy Books</h3>
+                <h3><span class="pixel-icon" aria-hidden="true">▤</span> Search & Rent / Buy Books</h3>
 
                 <!-- SEARCH -->
                 <input type="text" id="searchBook" placeholder="Search book or author..." onkeyup="searchBooks()">
@@ -87,15 +87,15 @@
                 <!-- RENT / BUY TYPE -->
                 <select id="bookType" onchange="updateBookPrice()">
                     <option value="">Select Option</option>
-                    <option value="library">📖 Library Study</option>
-                    <option value="home">🏠 Home Rent</option>
-                    <option value="buy">🛒 Buy Book</option>
+                    <option value="library">BOOK - Library Study</option>
+                    <option value="home">HOME - Home Rent</option>
+                    <option value="buy">BUY - Buy Book</option>
                 </select>
 
                 <!-- PRICE -->
                 <p id="bookPrice" style="font-weight:bold;"></p>
 
-                <button onclick="sendBookRequest()">📲 Send Request on WhatsApp</button>
+                <button onclick="sendBookRequest()"><span class="pixel-icon" aria-hidden="true">◉</span> Send Request on WhatsApp</button>
             </div>
 
 
@@ -106,7 +106,7 @@
     <!--adding ai chatbot-->
 
     <div class="card">
-        <h3>🤖 Library Helper</h3>
+        <h3><span class="pixel-icon" aria-hidden="true">▣</span> Library Helper</h3>
         <div id="chatLog" class="chat-log" aria-live="polite">
             <p class="msg bot">Hi! Ask me about books, fees, timings or seats.</p>
         </div>
@@ -129,7 +129,7 @@
 
             <!-- Library Info -->
             <div class="footer-box">
-                <h3>📚 THE TL LIBRARY</h3>
+                <h3><span class="pixel-icon" aria-hidden="true">▤</span> THE TL LIBRARY</h3>
                 <p class="footer-text">
                     A peaceful and modern study library designed for focused learning.
                     Explore. Learn. Succeed.
@@ -138,7 +138,7 @@
 
             <!-- Contact Details -->
             <div class="footer-box">
-                <h4>📞 Contact Us</h4>
+                <h4><span class="pixel-icon" aria-hidden="true">◉</span> Contact Us</h4>
                 <p>Email: <a href="mailto:tllibrary@gmail.com">tllibrary@gmail.com</a></p>
                 <p>WhatsApp: <a href="https://wa.me/917004495145">+91 70044 95145</a></p>
                 <p>Location: Main Market, City Center</p>
@@ -146,7 +146,7 @@
 
             <!-- Timings & Charges -->
             <div class="footer-box">
-                <h4>⏰ Timings & Charges</h4>
+                <h4><span class="pixel-icon" aria-hidden="true">◷</span> Timings & Charges</h4>
                 <p>Early Morning: 06:00–09:00 (Free)</p>
                 <p>Morning: ₹400 / month</p>
                 <p>Afternoon: ₹400 / month</p>
@@ -156,13 +156,13 @@
 
             <!-- Facilities -->
             <div class="footer-box">
-                <h4>✨ Facilities</h4>
+                <h4><span class="pixel-icon" aria-hidden="true">✦</span> Facilities</h4>
                 <ul>
-                    <li>📶 High-Speed Wi-Fi</li>
-                    <li>💧 Drinking Water</li>
-                    <li>🤝 Friendly Staff</li>
-                    <li>🔕 Quiet Study Zones</li>
-                    <li>🪑 Comfortable Seating</li>
+                    <li><span class="pixel-icon" aria-hidden="true">⌁</span> High-Speed Wi-Fi</li>
+                    <li><span class="pixel-icon" aria-hidden="true">◆</span> Drinking Water</li>
+                    <li><span class="pixel-icon" aria-hidden="true">✦</span> Friendly Staff</li>
+                    <li><span class="pixel-icon" aria-hidden="true">◖</span> Quiet Study Zones</li>
+                    <li><span class="pixel-icon" aria-hidden="true">▣</span> Comfortable Seating</li>
                 </ul>
             </div>
 

@@ -195,6 +195,18 @@ nav button {
   border-radius: 8px;
   background: none;
   color: #cfc8dd;
+  font-family: 'Press Start 2P', 'Courier New', monospace;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+nav button::before {
+  content: attr(data-icon);
+  display: inline-block;
+  width: 25px;
+  color: var(--gold);
+  font-family: 'Press Start 2P', 'Courier New', monospace;
+  font-size: 12px;
 }
 
 nav button:hover {

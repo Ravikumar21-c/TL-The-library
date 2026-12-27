@@ -79,7 +79,7 @@ function bookSeat() {
     const [time, price] = slot.split("|");
 
     const msg = `
-📚 Library Seat Booking
+[TL LIBRARY] Seat Booking
 
 Name: ${name}
 Seat: ${selectedSeat}
@@ -127,7 +127,7 @@ function sendBookRequest() {
     }
 
     const message = `
-📚 Book Request
+[TL LIBRARY] Book Request
 
 Book: ${selectedBook.name}
 Author: ${selectedBook.author}
@@ -204,13 +204,13 @@ function updateBookPrice() {
     }
 
     if (type === "library")
-        priceBox.innerText = `📖 Library Study Rent: ₹${selectedBook.libraryRent} / day`;
+        priceBox.innerText = `BOOK: Library Study Rent: ₹${selectedBook.libraryRent} / day`;
 
     if (type === "home")
-        priceBox.innerText = `🏠 Home Rent: ₹${selectedBook.homeRent} / week`;
+        priceBox.innerText = `HOME: Home Rent: ₹${selectedBook.homeRent} / week`;
 
     if (type === "buy")
-        priceBox.innerText = `🛒 Buy Price: ₹${selectedBook.buy}`;
+        priceBox.innerText = `BUY: Buy Price: ₹${selectedBook.buy}`;
 }
 
 
