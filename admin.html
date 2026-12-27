@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="shortcut icon" href="https://lnk.ink/TLlibrarylogo">
+<title>TL Library Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="login" id="loginBox">
+  <form class="card" id="loginForm">
+    <img src="https://lnk.ink/TLlibrarylogo" alt="TL Library Logo">
+    <h1>TL Library Admin</h1>
+    <p class="muted">Sign in to manage seats and books</p>
+    <label>Email<input type="email" id="email" autocomplete="username" required></label>
+    <label>Password<input type="password" id="password" autocomplete="current-password" required></label>
+    <button class="btn primary" id="loginBtn">Log in</button>
+  </form>
+</div>
+
+<div class="app" id="panel" hidden>
+  <aside>
+    <div class="brand"><img src="https://lnk.ink/TLlibrarylogo" alt=""><strong>TL Library</strong></div>
+    <nav>
+      <button data-page="dashboard" data-icon="▦">Dashboard</button>
+      <button data-page="seatsPage" data-icon="▣">Seats</button>
+      <button data-page="booksPage" data-icon="▤">Books</button>
+      <button data-page="settingsPage" data-icon="▦">Settings</button>
+    </nav>
+    <div class="account"><span id="who"></span><button class="btn" id="logoutBtn">Log out</button></div>
+  </aside>
+
+  <main>
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <div class="stats">
+        <div class="card"><span>Total seats</span><b id="sTotal">–</b></div>
+        <div class="card"><span>Free all day</span><b id="sFree">–</b></div>
+        <div class="card"><span>Blocked seats</span><b id="sBlocked">–</b></div>
+        <div class="card"><span>Books</span><b id="sBooks">–</b></div>
+      </div>
+      <div class="card"><h3>Seats taken in each time slot</h3><div id="occupancy"></div></div>
+    </section>
+
+    <section id="seatsPage">
+      <h2>Seats</h2>
+      <div class="card">
+        <div class="bar">
+          <label>Time slot<select id="slot">
+            <option>Early Morning</option><option>Morning</option><option>Afternoon</option>
+            <option>Evening</option><option>Full Day</option><option>Daily</option>
+            <option value="Blocked">Block seat (all times)</option>
+          </select></label>
+          <div class="actions">
+            <button class="btn primary" id="addSeat">+ Add seat</button>
+            <button class="btn danger" id="removeSeat">− Remove last seat</button>
+          </div>
+        </div>
+        <p class="muted">Tap a seat to book or free it in the selected slot.</p>
+        <p class="key"><i></i>Free <i class="booked"></i>Booked <i class="busy"></i>Taken by an overlapping slot <i class="blocked"></i>Blocked</p>
+        <div class="seats" id="adminSeats"></div>
+      </div>
+    </section>
+
+    <section id="booksPage">
+      <h2>Books</h2>
+      <form class="card" id="bookForm">
+        <h3 id="formTitle">Add a new book</h3>
+        <div class="grid">
+          <label>Book name<input id="bName" required></label>
+          <label>Author<input id="bAuthor" required></label>
+          <label>Library rent per day (₹)<input id="bLib" type="number" min="0" required></label>
+          <label>Home rent per week (₹)<input id="bHome" type="number" min="0" required></label>
+          <label>Buy price (₹)<input id="bBuy" type="number" min="0" required></label>
+        </div>
+        <div class="actions">
+          <button class="btn primary" id="saveBook">Add book</button>
+          <button class="btn" type="button" id="cancelEdit" hidden>Cancel</button>
+        </div>
+      </form>
+      <div class="card">
+        <input id="findBook" type="search" placeholder="Search by book or author" aria-label="Search books">
+        <div class="scroll"><table>
+          <thead><tr><th>Book</th><th>Author</th><th>Library/day</th><th>Home/week</th><th>Buy</th><th></th></tr></thead>
+          <tbody id="adminBooks"></tbody>
+        </table></div>
+      </div>
+    </section>
+
+    <section id="settingsPage">
+      <h2>Settings</h2>
+      <form class="card narrow" id="settingsForm" novalidate>
+        <label>Number of seats<input type="number" id="seatCount" min="1" max="200"></label>
+        <label>WhatsApp number (with 91)<input type="tel" id="phone"></label>
+        <div class="actions">
+          <button class="btn primary" id="saveSettings">Save settings</button>
+          <button class="btn" type="button" id="openChat">Open WhatsApp</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</div>
+
+<p id="status" role="status"></p>
+<script src="firebase-config.js"></script>
+<script src="books.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
