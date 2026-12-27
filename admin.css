@@ -1,0 +1,439 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+:root {
+  --brand: #7d1327;
+  --dark: #241437;
+  --gold: #ffc83d;
+  --bg: #f5f4f7;
+  --line: #e4e1ea;
+  --muted: #6b6578;
+  --red: #c62828;
+}
+
+body {
+  font: 15px/1.5 Inter, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--dark);
+}
+
+h1 {
+  font-size: 22px;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(36, 20, 55, .06);
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px 12px;
+  font: inherit;
+  border: 1px solid #cbc6d6;
+  border-radius: 8px;
+  background: #fff;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.btn {
+  padding: 9px 16px;
+  font-weight: 600;
+  border: 1px solid #cbc6d6;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--dark);
+}
+
+.btn:hover {
+  filter: brightness(.94);
+}
+
+.btn.primary {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+
+.btn.danger {
+  color: var(--red);
+  border-color: var(--red);
+}
+
+.btn.small {
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.login {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: linear-gradient(135deg, var(--brand), var(--dark));
+}
+
+.login .card {
+  width: 100%;
+  max-width: 360px;
+  padding: 32px;
+  text-align: center;
+}
+
+.login img {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+.login label {
+  text-align: left;
+  margin-top: 14px;
+}
+
+.login .btn {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+aside {
+  width: 230px;
+  flex-shrink: 0;
+  background: var(--dark);
+  color: #fff;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 8px;
+}
+
+.brand img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff;
+  object-fit: contain;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+nav button {
+  text-align: left;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: #cfc8dd;
+  font-family: 'Press Start 2P', 'Courier New', monospace;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+nav button::before {
+  content: attr(data-icon);
+  display: inline-block;
+  width: 25px;
+  color: var(--gold);
+  font-family: 'Press Start 2P', 'Courier New', monospace;
+  font-size: 12px;
+}
+
+nav button:hover {
+  background: rgba(255, 255, 255, .08);
+}
+
+nav button.active {
+  background: var(--brand);
+  color: #fff;
+  font-weight: 600;
+}
+
+.account {
+  margin-top: auto;
+  font-size: 12px;
+  display: grid;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+
+main {
+  flex: 1;
+  min-width: 0;
+  padding: 28px;
+  max-width: 1100px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.stats .card {
+  margin: 0;
+}
+
+.stats span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.stats b {
+  display: block;
+  font-size: 30px;
+  color: var(--brand);
+}
+
+.occ {
+  display: grid;
+  grid-template-columns: 110px 1fr 60px;
+  gap: 12px;
+  align-items: center;
+  margin: 8px 0;
+  font-size: 13px;
+}
+
+.occ div {
+  height: 10px;
+  background: var(--bg);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.occ i {
+  display: block;
+  height: 100%;
+  background: var(--brand);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 10px;
+}
+
+.bar select {
+  min-width: 220px;
+}
+
+.key {
+  font-size: 12px;
+  margin: 10px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  align-items: center;
+}
+
+.key i {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  border: 1px solid #9bcfae;
+  background: #e8f7ee;
+  margin-right: -8px;
+}
+
+.seats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(62px, 1fr));
+  gap: 8px;
+}
+
+.seat {
+  padding: 14px 0;
+  font-weight: 600;
+  border: 1px solid #9bcfae;
+  border-radius: 8px;
+  background: #e8f7ee;
+  color: #17633a;
+}
+
+.seat.booked,
+.key i.booked {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+.seat.busy,
+.key i.busy {
+  background: #ffe9b0;
+  border-color: #e0ad2c;
+  color: #6b4c00;
+}
+
+.seat.blocked,
+.key i.blocked {
+  background: #55505f;
+  border-color: #55505f;
+  color: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.narrow {
+  max-width: 420px;
+}
+
+.narrow label {
+  margin-bottom: 12px;
+}
+
+.scroll {
+  overflow-x: auto;
+  margin-top: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+th {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+td:last-child {
+  white-space: nowrap;
+  text-align: right;
+}
+
+td .btn {
+  margin-left: 6px;
+}
+
+#status {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  max-width: calc(100% - 32px);
+  padding: 12px 18px;
+  background: var(--dark);
+  color: #fff;
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  z-index: 5;
+}
+
+#status:empty {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .app {
+    flex-direction: column;
+  }
+
+  aside {
+    width: 100%;
+    height: auto;
+    gap: 10px;
+    padding: 12px;
+    z-index: 2;
+  }
+
+  nav {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .account {
+    margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  main {
+    padding: 16px;
+  }
+}
